@@ -1,0 +1,20 @@
+#write a program to print the following star pattern.
+
+'''
+for n = 3
+
+  *
+ ***
+*****
+
+'''
+n = int(input("enter a number: "))
+
+for i in range(1, n+1):
+    print(" " * (n-1), end="")
+    print("*" * (2*i-1), end="")
+    print("")
+
+# Remember these formulas
+#  Spaces = n - i
+#  Stars = 2*i - 1
